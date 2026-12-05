@@ -1,0 +1,396 @@
+{
+  "listings": [
+    {
+      "url": "https://example.com/sample/RE-001",
+      "title": "4-bedroom apartment for sale in Nasr City",
+      "description": "172 sqm. Super lux finishing, ready to move in.",
+      "area": "Nasr City",
+      "price": 4600000,
+      "rooms": 4,
+      "size_sqm": 172,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-002",
+      "title": "شقة 3 غرف للبيع في المعادي",
+      "description": "المساحة 149 متر. متجددة بالكامل مع بلكونة واسعة.",
+      "area": "Maadi",
+      "price": 5600000,
+      "rooms": 3,
+      "size_sqm": 149,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-003",
+      "title": "2-bedroom apartment for sale in Heliopolis",
+      "description": "126 sqm. Close to services and public transport. Installments available.",
+      "area": "Heliopolis",
+      "price": 4950000,
+      "rooms": 2,
+      "size_sqm": 126,
+      "payment_plan": "installments"
+    },
+    {
+      "url": "https://example.com/sample/RE-004",
+      "title": "شقة 1 غرف للبيع في القاهرة الجديدة",
+      "description": "المساحة 103 متر. دور مرتفع وفيه أسانسير.",
+      "area": "New Cairo",
+      "price": 4200000,
+      "rooms": 1,
+      "size_sqm": 103,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-005",
+      "title": "4-bedroom apartment for sale in Sheikh Zayed",
+      "description": "192 sqm. Quiet street near a metro station.",
+      "area": "Sheikh Zayed",
+      "price": 5550000,
+      "rooms": 4,
+      "size_sqm": 192,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-006",
+      "title": "شقة 3 غرف للبيع في الدقي",
+      "description": "المساحة 139 متر. وحدة ناصية وريسبشن واسع. متاح تقسيط.",
+      "area": "Dokki",
+      "price": 4600000,
+      "rooms": 3,
+      "size_sqm": 139,
+      "payment_plan": "installments"
+    },
+    {
+      "url": "https://example.com/sample/RE-007",
+      "title": "2-bedroom apartment for sale in Nasr City",
+      "description": "116 sqm. Garden view, close to schools and shops.",
+      "area": "Nasr City",
+      "price": 3550000,
+      "rooms": 2,
+      "size_sqm": 116,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-008",
+      "title": "شقة 1 غرف للبيع في المعادي",
+      "description": "المساحة 93 متر. تشطيب ممتاز ونور طبيعي.",
+      "area": "Maadi",
+      "price": 4050000,
+      "rooms": 1,
+      "size_sqm": 93,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-009",
+      "title": "4-bedroom apartment for sale in Heliopolis",
+      "description": "182 sqm. Super lux finishing, ready to move in. Installments available.",
+      "area": "Heliopolis",
+      "price": 6300000,
+      "rooms": 4,
+      "size_sqm": 182,
+      "payment_plan": "installments"
+    },
+    {
+      "url": "https://example.com/sample/RE-010",
+      "title": "شقة 3 غرف للبيع في القاهرة الجديدة",
+      "description": "المساحة 159 متر. متجددة بالكامل مع بلكونة واسعة.",
+      "area": "New Cairo",
+      "price": 5700000,
+      "rooms": 3,
+      "size_sqm": 159,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-011",
+      "title": "2-bedroom apartment for sale in Sheikh Zayed",
+      "description": "136 sqm. Close to services and public transport.",
+      "area": "Sheikh Zayed",
+      "price": 5100000,
+      "rooms": 2,
+      "size_sqm": 136,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-012",
+      "title": "شقة 1 غرف للبيع في الدقي",
+      "description": "المساحة 83 متر. دور مرتفع وفيه أسانسير. متاح تقسيط.",
+      "area": "Dokki",
+      "price": 2750000,
+      "rooms": 1,
+      "size_sqm": 83,
+      "payment_plan": "installments"
+    },
+    {
+      "url": "https://example.com/sample/RE-013",
+      "title": "4-bedroom apartment for sale in Nasr City",
+      "description": "172 sqm. Quiet street near a metro station.",
+      "area": "Nasr City",
+      "price": 5400000,
+      "rooms": 4,
+      "size_sqm": 172,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-014",
+      "title": "شقة 3 غرف للبيع في المعادي",
+      "description": "المساحة 149 متر. وحدة ناصية وريسبشن واسع.",
+      "area": "Maadi",
+      "price": 6450000,
+      "rooms": 3,
+      "size_sqm": 149,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-015",
+      "title": "2-bedroom apartment for sale in Heliopolis",
+      "description": "126 sqm. Garden view, close to schools and shops. Installments available.",
+      "area": "Heliopolis",
+      "price": 4600000,
+      "rooms": 2,
+      "size_sqm": 126,
+      "payment_plan": "installments"
+    },
+    {
+      "url": "https://example.com/sample/RE-016",
+      "title": "شقة 1 غرف للبيع في القاهرة الجديدة",
+      "description": "المساحة 103 متر. تشطيب ممتاز ونور طبيعي.",
+      "area": "New Cairo",
+      "price": 3150000,
+      "rooms": 1,
+      "size_sqm": 103,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-017",
+      "title": "4-bedroom apartment for sale in Sheikh Zayed",
+      "description": "192 sqm. Super lux finishing, ready to move in.",
+      "area": "Sheikh Zayed",
+      "price": 5650000,
+      "rooms": 4,
+      "size_sqm": 192,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-018",
+      "title": "شقة 3 غرف للبيع في الدقي",
+      "description": "المساحة 139 متر. متجددة بالكامل مع بلكونة واسعة. متاح تقسيط.",
+      "area": "Dokki",
+      "price": 5450000,
+      "rooms": 3,
+      "size_sqm": 139,
+      "payment_plan": "installments"
+    },
+    {
+      "url": "https://example.com/sample/RE-019",
+      "title": "2-bedroom apartment for sale in Nasr City",
+      "description": "116 sqm. Close to services and public transport.",
+      "area": "Nasr City",
+      "price": 3200000,
+      "rooms": 2,
+      "size_sqm": 116,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-020",
+      "title": "Nice flat, call for details",
+      "description": "No price or location in the ad.",
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-021",
+      "title": "4-bedroom apartment for sale in Heliopolis",
+      "description": "182 sqm. Quiet street near a metro station. Installments available.",
+      "area": "Heliopolis",
+      "price": 6700000,
+      "rooms": 4,
+      "size_sqm": 182,
+      "payment_plan": "installments"
+    },
+    {
+      "url": "https://example.com/sample/RE-022",
+      "title": "شقة 3 غرف للبيع في القاهرة الجديدة",
+      "description": "المساحة 159 متر. وحدة ناصية وريسبشن واسع.",
+      "area": "New Cairo",
+      "price": 5000000,
+      "rooms": 3,
+      "size_sqm": 159,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-023",
+      "title": "2-bedroom apartment for sale in Sheikh Zayed",
+      "description": "136 sqm. Garden view, close to schools and shops.",
+      "area": "Sheikh Zayed",
+      "price": 5050000,
+      "rooms": 2,
+      "size_sqm": 136,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-024",
+      "title": "شقة 1 غرف للبيع في الدقي",
+      "description": "المساحة 83 متر. تشطيب ممتاز ونور طبيعي. متاح تقسيط.",
+      "area": "Dokki",
+      "price": 3250000,
+      "rooms": 1,
+      "size_sqm": 83,
+      "payment_plan": "installments"
+    },
+    {
+      "url": "https://example.com/sample/RE-025",
+      "title": "4-bedroom apartment for sale in Nasr City",
+      "description": "172 sqm. Super lux finishing, ready to move in.",
+      "area": "Nasr City",
+      "price": 4200000,
+      "rooms": 4,
+      "size_sqm": 172,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-026",
+      "title": "شقة 3 غرف للبيع في المعادي",
+      "description": "المساحة 149 متر. متجددة بالكامل مع بلكونة واسعة.",
+      "area": "Maadi",
+      "price": 6600000,
+      "rooms": 3,
+      "size_sqm": 149,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-027",
+      "title": "2-bedroom apartment for sale in Heliopolis",
+      "description": "126 sqm. Close to services and public transport. Installments available.",
+      "area": "Heliopolis",
+      "price": 4400000,
+      "rooms": 2,
+      "size_sqm": 126,
+      "payment_plan": "installments"
+    },
+    {
+      "url": "https://example.com/sample/RE-028",
+      "title": "شقة 1 غرف للبيع في القاهرة الجديدة",
+      "description": "المساحة 103 متر. دور مرتفع وفيه أسانسير.",
+      "area": "New Cairo",
+      "price": 4700000,
+      "rooms": 1,
+      "size_sqm": 103,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-029",
+      "title": "4-bedroom apartment for sale in Sheikh Zayed",
+      "description": "192 sqm. Quiet street near a metro station.",
+      "area": "Sheikh Zayed",
+      "price": 6100000,
+      "rooms": 4,
+      "size_sqm": 192,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-030",
+      "title": "شقة 3 غرف للبيع في الدقي",
+      "description": "المساحة 139 متر. وحدة ناصية وريسبشن واسع. متاح تقسيط.",
+      "area": "Dokki",
+      "price": 5900000,
+      "rooms": 3,
+      "size_sqm": 139,
+      "payment_plan": "installments"
+    },
+    {
+      "url": "https://example.com/sample/RE-031",
+      "title": "2-bedroom apartment for sale in Nasr City",
+      "description": "116 sqm. Garden view, close to schools and shops.",
+      "area": "Nasr City",
+      "price": 3400000,
+      "rooms": 2,
+      "size_sqm": 116,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-032",
+      "title": "شقة 1 غرف للبيع في المعادي",
+      "description": "المساحة 93 متر. تشطيب ممتاز ونور طبيعي.",
+      "area": "Maadi",
+      "price": 4150000,
+      "rooms": 1,
+      "size_sqm": 93,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-033",
+      "title": "4-bedroom apartment for sale in Heliopolis",
+      "description": "182 sqm. Super lux finishing, ready to move in. Installments available.",
+      "area": "Heliopolis",
+      "price": 6200000,
+      "rooms": 4,
+      "size_sqm": 182,
+      "payment_plan": "installments"
+    },
+    {
+      "url": "https://example.com/sample/RE-034",
+      "title": "شقة 3 غرف للبيع في القاهرة الجديدة",
+      "description": "المساحة 159 متر. متجددة بالكامل مع بلكونة واسعة.",
+      "area": "New Cairo",
+      "price": 6250000,
+      "rooms": 3,
+      "size_sqm": 159,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-035",
+      "title": "2-bedroom apartment for sale in Sheikh Zayed",
+      "description": "136 sqm. Close to services and public transport.",
+      "area": "Sheikh Zayed",
+      "price": 5100000,
+      "rooms": 2,
+      "size_sqm": 136,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-036",
+      "title": "شقة 1 غرف للبيع في الدقي",
+      "description": "المساحة 83 متر. دور مرتفع وفيه أسانسير. متاح تقسيط.",
+      "area": "Dokki",
+      "price": 3200000,
+      "rooms": 1,
+      "size_sqm": 83,
+      "payment_plan": "installments"
+    },
+    {
+      "url": "https://example.com/sample/RE-037",
+      "title": "4-bedroom apartment for sale in Nasr City",
+      "description": "172 sqm. Quiet street near a metro station.",
+      "area": "Nasr City",
+      "price": 4200000,
+      "rooms": 4,
+      "size_sqm": 172,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-038",
+      "title": "شقة 3 غرف للبيع في المعادي",
+      "description": "المساحة 149 متر. وحدة ناصية وريسبشن واسع.",
+      "area": "Maadi",
+      "price": 5750000,
+      "rooms": 3,
+      "size_sqm": 149,
+      "payment_plan": "cash"
+    },
+    {
+      "url": "https://example.com/sample/RE-039",
+      "title": "2-bedroom apartment for sale in Heliopolis",
+      "description": "126 sqm. Garden view, close to schools and shops. Installments available.",
+      "area": "Heliopolis",
+      "price": 4250000,
+      "rooms": 2,
+      "size_sqm": 126,
+      "payment_plan": "installments"
+    },
+    {
+      "url": "https://example.com/sample/RE-040",
+      "title": "Nice flat, call for details",
+      "description": "No price or location in the ad.",
+      "payment_plan": "cash"
+    }
+  ]
+}
